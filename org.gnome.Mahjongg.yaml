@@ -18,8 +18,8 @@ modules:
     buildsystem: meson
     sources:
       - type: archive
-        url: https://download.gnome.org/sources/gnome-mahjongg/51/gnome-mahjongg-51.1.tar.xz
-        sha256: 2ef9a1cd246d8ccc9ccd27fa435f972a81def9cf3eccc4c880cbb8929ffb8821
+        url: https://download.gnome.org/sources/gnome-mahjongg/51/gnome-mahjongg-51.2.tar.xz
+        sha256: 35edf82b955041537ebc6abffc2bccd23780a5d34fc50bc4b8c2d135357921e4
         x-checker-data:
           type: gnome
           name: gnome-mahjongg
